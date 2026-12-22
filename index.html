@@ -897,6 +897,7 @@ const POLE={city:'Nordpolen',lon:0,lat:80};
 const STOPS=[
  {
   "key": "christmasisland",
+  "arrRev": true,
   "city": "Christmas Island",
   "land": "Kiribati",
   "lon": 178.6,
@@ -1390,7 +1391,7 @@ function setScene(key,rev){
 function showModal(){
   const m=$('#modal');m.hidden=false;clearTimer();
   const s=STOPS[C.i],R=s.rounds,rd=R[C.r];
-  setScene(C.stage==='arrive'?(s.sc0||s.key):(rd.sc||s.key),C.stage==='a');
+  setScene(C.stage==='arrive'?(s.sc0||s.key):(rd.sc||s.key),C.stage==='a'||(C.stage==='arrive'&&!!s.arrRev&&S.mode==='a'));
     let h='';
   if(C.stage==='arrive'){
     h=`<div class="actions" style="margin-top:0"><button class="btn gold big" onclick="toQ()">${(S.mode||'a')==='q'?'Spørsmålet →':'Spørsmål og svar →'}</button></div>`;
