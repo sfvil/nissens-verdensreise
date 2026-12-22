@@ -636,8 +636,9 @@ SCENES.christmasisland={snow:false,draw:r=>{
   // skilt
   s+=`<path d="M1300 800V640" stroke="#5a3a28" stroke-width="12"/><g transform="translate(1300 640) rotate(-3)"><rect x="-130" y="-48" width="260" height="70" rx="6" fill="#d6b078" stroke="#5a3a28" stroke-width="5"/><text x="0" y="-6" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="30" fill="#3a2a20">CHRISTMAS</text><text x="0" y="16" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="24" fill="${BRICK}">ISLAND</text></g>`;
   s+=crowd(r,[400,520,700,880,1010,1120,1400,1500],850,{s:1.3,hat:'#d8332f'});
+  s+=`<g transform="translate(1500 700)"><path d="M-80 0H80L56 28H-56Z" fill="#6b4a3a"/><path d="M0 0V-170" stroke="#4a3426" stroke-width="6"/><path d="M-6 -160L-70 -20H-6Z M6 -160L66 -20H6Z" fill="#f4e8cc"/><path d="M0 -170l30 8l-30 10z" fill="${BRICK}"/></g>`;
   return s;},
- rev:r=>`<g transform="translate(960 150)"><path d="M-330 -30L330 -30L300 20L330 70L-330 70L-300 20Z" fill="#f6ead0" stroke="${BRICK}" stroke-width="5"/><text x="0" y="12" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="34" fill="#2a1f1a">Christmas Island</text><text x="0" y="48" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="24" fill="${BRICK}">Kiribati</text></g><g transform="translate(1500 700)"><path d="M-80 0H80L56 28H-56Z" fill="#6b4a3a"/><path d="M0 0V-170" stroke="#4a3426" stroke-width="6"/><path d="M-6 -160L-70 -20H-6Z M6 -160L66 -20H6Z" fill="#f4e8cc"/><path d="M0 -170l30 8l-30 10z" fill="${BRICK}"/></g>`};
+ rev:r=>`<g transform="translate(960 150)"><path d="M-330 -30L330 -30L300 20L330 70L-330 70L-300 20Z" fill="#f6ead0" stroke="${BRICK}" stroke-width="5"/><text x="0" y="12" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="34" fill="#2a1f1a">Christmas Island</text><text x="0" y="48" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="24" fill="${BRICK}">Kiribati</text></g>`};
 
 SCENES.christmasindian={snow:false,draw:r=>{
   let s=skyG([[0,'#0b1d2e'],[.55,'#1d4a5a'],[1,'#3a7a6a']])+stars(r,45,380,'#ffe9a8');
@@ -1392,7 +1393,7 @@ function setScene(key,rev){
 function showModal(){
   const m=$('#modal');m.hidden=false;clearTimer();
   const s=STOPS[C.i],R=s.rounds,rd=R[C.r];
-  setScene(C.stage==='arrive'?(s.sc0||s.key):(rd.sc||s.key),C.stage==='a'||(C.stage==='arrive'&&!!s.arrRev&&S.mode==='a'));
+  setScene(C.stage==='arrive'?(s.sc0||s.key):(rd.sc||s.key),(C.stage==='a'&&!s.arrRev)||(C.stage==='arrive'&&!!s.arrRev&&S.mode==='a'));
     let h='';
   if(C.stage==='arrive'){
     h=`<div class="actions" style="margin-top:0"><button class="btn gold big" onclick="toQ()">${(S.mode||'a')==='q'?'Spørsmålet →':'Spørsmål og svar →'}</button></div>`;
