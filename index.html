@@ -16,7 +16,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .partq{font-size:1.15rem;font-weight:800;padding:.6rem 1rem;color:var(--paper);opacity:.9;align-self:center}
-.nl-wrap,.nl-badge,.nl-card,#nl-badge,#nl-card{display:none!important}
 </style>
 </head>
 <body>
@@ -1437,11 +1436,5 @@ window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?
   (function tick(){x.clearRect(0,0,W,H);x.fillStyle='rgba(255,255,255,.75)';f.forEach(p=>{p.y+=p.s;p.d+=.01;p.x+=Math.sin(p.d)*.4;if(p.y>H){p.y=-5;p.x=Math.random()*W}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});requestAnimationFrame(tick)})();
 })();
 </script>
-<script>(function(){var S='.nl-wrap,.nl-badge,.nl-card,#nl-badge,#nl-card',C=S+'{display:none!important}';
-function k(r){try{r.querySelectorAll(S).forEach(function(e){e.remove()})}catch(x){}}
-function w(r){k(r);try{var st=document.createElement('style');st.textContent=C;r.appendChild(st);new MutationObserver(function(){k(r)}).observe(r,{childList:true,subtree:true})}catch(x){}}
-try{var o=Element.prototype.attachShadow;Element.prototype.attachShadow=function(i){var r=o.call(this,i);w(r);return r}}catch(x){}
-function a(){k(document);try{document.querySelectorAll('*').forEach(function(e){if(e.shadowRoot)k(e.shadowRoot)})}catch(x){}}
-a();new MutationObserver(a).observe(document.documentElement,{childList:true,subtree:true});setInterval(a,1000)})();</script>
 </body>
 </html>

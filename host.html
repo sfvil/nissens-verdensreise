@@ -21,7 +21,6 @@ main{max-width:46rem;margin:0 auto;padding:1rem}
 #set input{font:inherit;width:100%;padding:.5rem;border-radius:.5rem;border:0;margin:.3rem 0;border-left:.4rem solid var(--tc)}#set .cnt button{margin-right:.4rem}
 .oh{margin-top:.6rem;padding:.5rem .7rem;border-radius:.6rem;background:#3a2f63;border-left:.3rem solid #b9a3ff}
 .sp{display:inline-block;background:#1db954;color:#0b1a10;font-weight:800;text-decoration:none;border-radius:2rem;padding:.6rem 1.2rem}
-.nl-wrap,.nl-badge,.nl-card,#nl-badge,#nl-card{display:none!important}
 </style></head><body>
 <header><b>🎅 Vertsside</b><div class="nav"><button class="g" id="tb">Lag</button><button class="g" id="lb">Stopp</button><button class="g" id="pv">←</button><button id="nx">→</button></div></header>
 <div id="sb"></div><div id="set"></div><div id="list"></div><main id="m"></main>
@@ -63,10 +62,4 @@ function renderSet(){set.innerHTML=`<div class="cnt">Antall lag: ${[2,3,4].map(n
 window.setN=n=>{while(teams.length<n)teams.push(DEF[teams.length]);teams.length=n;sv();renderSet();board();show(1)};window.teams=teams;
 document.getElementById('tb').onclick=()=>{if(set.style.display=='block'){set.style.display='none';show(1)}else{list.style.display='none';renderSet();set.style.display='block'}};
 show();
-</script><script>(function(){var S='.nl-wrap,.nl-badge,.nl-card,#nl-badge,#nl-card',C=S+'{display:none!important}';
-function k(r){try{r.querySelectorAll(S).forEach(function(e){e.remove()})}catch(x){}}
-function w(r){k(r);try{var st=document.createElement('style');st.textContent=C;r.appendChild(st);new MutationObserver(function(){k(r)}).observe(r,{childList:true,subtree:true})}catch(x){}}
-try{var o=Element.prototype.attachShadow;Element.prototype.attachShadow=function(i){var r=o.call(this,i);w(r);return r}}catch(x){}
-function a(){k(document);try{document.querySelectorAll('*').forEach(function(e){if(e.shadowRoot)k(e.shadowRoot)})}catch(x){}}
-a();new MutationObserver(a).observe(document.documentElement,{childList:true,subtree:true});setInterval(a,1000)})();</script>
-</body></html>
+</script></body></html>
