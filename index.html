@@ -500,8 +500,7 @@ SCENES.london={draw:r=>{
  rev:r=>{return `<g>`+
   `<g transform="translate(960 372)"><ellipse cx="-58" cy="-62" rx="26" ry="26" fill="#a87a48"/><ellipse cx="58" cy="-62" rx="26" ry="26" fill="#a87a48"/><ellipse cx="-58" cy="-62" rx="14" ry="14" fill="#d9a878"/><ellipse cx="58" cy="-62" rx="14" ry="14" fill="#d9a878"/><circle cx="0" cy="-30" r="76" fill="#c28f58"/><ellipse cx="0" cy="-8" rx="34" ry="26" fill="#e6c08c"/><circle cx="-26" cy="-44" r="7" fill="${INK}"/><circle cx="26" cy="-44" r="7" fill="${INK}"/><ellipse cx="0" cy="-18" rx="11" ry="8" fill="${INK}"/><path d="M-14 2Q0 12 14 2" fill="none" stroke="${INK}" stroke-width="4" stroke-linecap="round"/><ellipse cx="-96" cy="24" rx="22" ry="30" fill="#c28f58" transform="rotate(30 -96 24)"/><ellipse cx="96" cy="24" rx="22" ry="30" fill="#c28f58" transform="rotate(-30 96 24)"/></g>`+
   `<g transform="translate(1180 470) rotate(8)"><rect x="-44" y="-100" width="88" height="130" rx="4" fill="#2f6a5a"/><rect x="-44" y="-100" width="12" height="130" fill="#1f4a3e"/><rect x="-22" y="-80" width="56" height="30" fill="#f6ead0"/><path d="M-22 -34H34M-22 -22H34" stroke="${GOLD}" stroke-width="4"/></g>`+
-  `<g transform="translate(696 398)"><rect x="-34" y="-56" width="68" height="62" rx="16" fill="#e8b84a"/><rect x="-26" y="-72" width="52" height="18" rx="6" fill="#8a5a3a"/><rect x="-24" y="-40" width="48" height="26" fill="#f6ead0"/><text x="0" y="-21" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="13" fill="${BRICK}">HONNING</text></g>`+
-  `<g transform="translate(960 175)"><path d="M-340 0Q0 40 340 0V60Q0 100 -340 60Z" fill="#f6ead0" stroke="${BRICK}" stroke-width="5"/><text x="0" y="63" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="42" fill="${BRICK}">OLE BRUMM 100 ÅR</text></g>`+`</g>`}};
+  `<g transform="translate(696 398)"><rect x="-34" y="-56" width="68" height="62" rx="16" fill="#e8b84a"/><rect x="-26" y="-72" width="52" height="18" rx="6" fill="#8a5a3a"/><rect x="-24" y="-40" width="48" height="26" fill="#f6ead0"/><text x="0" y="-21" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="13" fill="${BRICK}">HONNING</text></g>`+`</g>`}};
 
 SCENES.edinburgh={draw:r=>{
   let s=skyG([[0,'#12122e'],[.5,'#2c2f5e'],[1,'#7a6a8a']])+stars(r,50,360,'#ffe9a8');
@@ -657,7 +656,7 @@ SCENES.christmasindian={snow:false,draw:r=>{
   s+=tree(640,730,260,r)+tree(1280,730,230,r);
   s+=`<path d="M960 740V560" stroke="#5a3a28" stroke-width="12"/><g transform="translate(960 560) rotate(-2)"><rect x="-150" y="-52" width="300" height="76" rx="6" fill="#d6b078" stroke="#5a3a28" stroke-width="5"/><text x="0" y="-8" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="30" fill="#3a2a20">CHRISTMAS ISLAND</text><text x="0" y="16" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="20" fill="${BRICK}">AUSTRALIA</text></g>`;
   return s;},
- rev:r=>`<g transform="translate(960 160)"><path d="M-330 -30L330 -30L300 20L330 70L-330 70L-300 20Z" fill="#f6ead0" stroke="#2d5a4a" stroke-width="5"/><text x="0" y="12" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="34" fill="#2a1f1a">DET INDISKE HAV</text><text x="0" y="48" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="24" fill="#2d5a4a">sør for Java, Indonesia</text></g>`};
+ rev:r=>''};
 
 SCENES.zion={draw:r=>{
   let s=skyG([[0,'#1f2a5e'],[.35,'#6a4a8a'],[.6,'#f0907a'],[1,'#ffd0a0']])+stars(r,36,260,'#ffe9a8');
@@ -790,7 +789,7 @@ SCENES.greatwall={draw:r=>{
   s+=tree(140,1010,340,r)+tree(1760,1000,300,r)+tree(90,1050,200,r);
   
   return s;},
- rev:r=>bannerRev('DEN KINESISKE MUR')};
+ rev:r=>''};
 
 SCENES.transilvania={draw:r=>{
   let s=skyG([[0,'#0b1030'],[.5,'#2a2a5a'],[1,'#6a4a7a']])+stars(r,48,380,'#fff1c0');
@@ -837,7 +836,7 @@ SCENES.eastafrica={snow:false,draw:r=>{
   // fugler/stjerne
   s+=star4(960,330,14,'#fff6d0');
   return s;},
- rev:r=>bannerRev('THE BIG FIVE','#2d5a4a')};
+ rev:r=>''};
 
 SCENES.brasil={snow:false,draw:r=>{
   let s=skyG([[0,'#0f2a5a'],[.45,'#2a8a8a'],[.75,'#f2c04a'],[1,'#ffe8a0']])+stars(r,20,260,'#fff6d0');
@@ -857,7 +856,7 @@ SCENES.brasil={snow:false,draw:r=>{
   // konfetti
   for(let i=0;i<40;i++)s+=`<rect x="${f1(r()*1920)}" y="${f1(80+r()*360)}" width="14" height="8" rx="2" fill="${pick(r,[BRICK,GOLD,'#4ae8a0','#4aa8e8'])}" transform="rotate(${f1(r()*180)} ${f1(r()*1920)} 300)" opacity=".85"/>`;
   return s;},
- rev:r=>bannerRev('LIONEL MESSI','#2d5a4a')};
+ rev:r=>''};
 
 SCENES.hollywood={draw:r=>{
   let s=skyG([[0,'#150f3f'],[.4,'#4a2a7a'],[.7,'#d8587a'],[1,'#ffb070']])+stars(r,40,280,'#ffe9a8');
@@ -959,7 +958,7 @@ const STOPS=[
     "q": "Hvilket hav ligger denne Christmas Island i?",
     "hint": "Øya hører til Australia, men ligger nærmere Indonesia.",
     "a": "Det indiske hav",
-    "fact": "Øya ligger sør for Java, og fikk navnet fordi den ble oppdaget første juledag i 1643."
+    "fact": "Øya ligger sør for Java i Indonesia, og fikk navnet fordi den ble oppdaget første juledag i 1643."
    }
   ]
  },
