@@ -370,7 +370,8 @@ SCENES.tokyo={draw:r=>{
   s+=lamp(700,820,270);
   s+=crowd(r,[330,470,560,640,900,1260,1380,1640],790,{s:1.15,phone:1});
   s+=person(1040,830,1.3,r,{umb:'#d8402f'})+person(1210,840,1.3,r,{umb:'#2d6a8a'});
-  return s;}};
+  return s;},
+ rev:r=>bannerRev('JAPAN','#b3392f')};
 
 SCENES.betlehem={draw:r=>{
   let s=skyG([[0,'#07102e'],[.55,'#1d2f6b'],[1,'#d98a5a']])+stars(r,60,430,'#ffe9a8');
@@ -790,7 +791,7 @@ SCENES.greatwall={draw:r=>{
   s+=tree(140,1010,340,r)+tree(1760,1000,300,r)+tree(90,1050,200,r);
   
   return s;},
- rev:r=>''};
+ rev:r=>bannerRev('DEN KINESISKE MUR','#b3392f')};
 
 SCENES.transilvania={draw:r=>{
   let s=skyG([[0,'#0b1030'],[.5,'#2a2a5a'],[1,'#6a4a7a']])+stars(r,48,380,'#fff1c0');
@@ -966,6 +967,7 @@ const STOPS=[
  },
  {
   "key": "tokyo",
+  "arrRev": true,
   "city": "Japan",
   "land": "",
   "lon": 139.7,
@@ -983,6 +985,7 @@ const STOPS=[
  },
  {
   "key": "greatwall",
+  "arrRev": true,
   "city": "Den kinesiske mur",
   "land": "",
   "lon": 116,
