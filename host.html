@@ -63,5 +63,10 @@ function renderSet(){set.innerHTML=`<div class="cnt">Antall lag: ${[2,3,4].map(n
 window.setN=n=>{while(teams.length<n)teams.push(DEF[teams.length]);teams.length=n;sv();renderSet();board();show(1)};window.teams=teams;
 document.getElementById('tb').onclick=()=>{if(set.style.display=='block'){set.style.display='none';show(1)}else{list.style.display='none';renderSet();set.style.display='block'}};
 show();
-</script><script>(function(){var S='.nl-wrap,.nl-badge,.nl-card,#nl-badge,#nl-card';function k(){try{document.querySelectorAll(S).forEach(function(e){e.remove()})}catch(x){}}k();new MutationObserver(k).observe(document.documentElement,{childList:true,subtree:true});setInterval(k,1000)})();</script>
+</script><script>(function(){var S='.nl-wrap,.nl-badge,.nl-card,#nl-badge,#nl-card',C=S+'{display:none!important}';
+function k(r){try{r.querySelectorAll(S).forEach(function(e){e.remove()})}catch(x){}}
+function w(r){k(r);try{var st=document.createElement('style');st.textContent=C;r.appendChild(st);new MutationObserver(function(){k(r)}).observe(r,{childList:true,subtree:true})}catch(x){}}
+try{var o=Element.prototype.attachShadow;Element.prototype.attachShadow=function(i){var r=o.call(this,i);w(r);return r}}catch(x){}
+function a(){k(document);try{document.querySelectorAll('*').forEach(function(e){if(e.shadowRoot)k(e.shadowRoot)})}catch(x){}}
+a();new MutationObserver(a).observe(document.documentElement,{childList:true,subtree:true});setInterval(a,1000)})();</script>
 </body></html>
